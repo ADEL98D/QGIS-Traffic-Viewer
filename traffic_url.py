@@ -59,7 +59,7 @@ def build_tile_url(
 
     style_number = resolve_style(style, language, annotations)
     layers = "{}@221097413,traffic|seconds_into_week:-1".format(base_map)
-    encoded_layers = quote(layers, safe="@,|:-")
+    encoded_layers = quote(layers, safe="@,:-")
 
     return (
         "{base}?lyrs={layers}&hl={language}&style={style}"
