@@ -94,7 +94,7 @@ pygments_style = 'sphinx'
 html_theme = 'default'
 
 # Theme options are theme-specific and customize the look and feel of a theme
-# further.  For a list of options available to all themes, see the
+# further.  For a list of options available for each theme, see the
 # documentation.
 #html_theme_options = {}
 
@@ -203,7 +203,7 @@ latex_documents = [
 #latex_appendices = []
 
 # If false, no module index is generated.
-#html_domain_indices = True
+#latex_domain_indices = True
 
 
 # -- Options for manual page output --------------------------------------------
